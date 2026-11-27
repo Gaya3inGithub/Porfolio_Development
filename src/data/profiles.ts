@@ -39,6 +39,6 @@ export const profiles = [
     username: "A2Z DSA Sheet",
     description:
       "Following Striver's A2Z DSA Sheet for Data Structures, Algorithms, System Design, and interview preparation.",
-    url: "https://takeuforward.org/dsa/strivers-a2z-sheet-learn-dsa-a-to-z",
+    url: "https://takeuforward.org/profile/gayathri_tuf_31",
   },
 ];
